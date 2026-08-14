@@ -5,3 +5,7 @@ Las dos cosas que más te llamaron la atención  del curso.
 Las dos cosas que no alcanzamos a ver pero se mencionaron , y que te gustaría aprender próximamente.
 1.Programación en un lenguaje específico: Git es la herramienta, no el contenido de programación.
 2.Administración empresarial avanzada de organizaciones y políticas de GitHub/GitLab.
+
+OPINIONES SAKURA: había olvidado el punto que acertadamente comentas: git es la herramienta y no el contenido, ciertamente y estoy de acuerdo con ello, por lo tanto
+agrego el punto de practicar un poco más sobre la parte colaborativa y los permisos para poder utilizarse con los estudiantes y los proyectos, dando seguimiento
+a ellos y a las colaboraciones en ello.
