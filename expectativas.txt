@@ -1,0 +1,7 @@
+Las dos cosas que más te llamaron la atención  del curso.
+1.La importancia de conocer esta herramienta para el seguimiento en un equipo de desarrollo colaborativo.
+2.La utilidad que se tiene como optimizacion de tiempo para trabajar en equipo e implementarlo en las asignatura de desarrollo de software.
+
+Las dos cosas que no alcanzamos a ver pero se mencionaron , y que te gustaría aprender próximamente.
+1.Programación en un lenguaje específico: Git es la herramienta, no el contenido de programación.
+2.Administración empresarial avanzada de organizaciones y políticas de GitHub/GitLab.
